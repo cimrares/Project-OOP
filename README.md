@@ -6,10 +6,10 @@ own behaviour, and you can switch between them at any time.
 
 ## Card suits
 
-♠ Spades: Piercing shot: passes through multiple enemies\n
-♥ Hearts: Lifesteal: heals the player when it hits\n
-♦ Diamonds:  Critical shot: deals heavy damage to a single target\n
-♣ Clubs: Explosive: damages every enemy in a small area\n
+♠ Spades: Piercing shot: passes through multiple enemies | 
+♥ Hearts: Lifesteal: heals the player when it hits |
+♦ Diamonds:  Critical shot: deals heavy damage to a single target |
+♣ Clubs: Explosive: damages every enemy in a small area | 
 
 ## Progression
 
