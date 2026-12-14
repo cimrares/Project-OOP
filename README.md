@@ -1,5 +1,40 @@
-# Nu primesc notă pentru că nu am pus titlu și descriere
+# Deal With It
 
+**Deal With It** is a 2D top-down shooter written in C++ with SFML. You fight off waves
+of enemies in an arena using playing cards as ammo. There are four suits, each with its
+own behaviour, and you can switch between them at any time.
+
+## Card suits
+
+♠ Spades: Piercing shot: passes through multiple enemies |
+♥ Hearts: Lifesteal: heals the player when it hits |
+♦ Diamonds:  Critical shot: deals heavy damage to a single target |
+♣ Clubs: Explosive: damages every enemy in a small area |
+
+## Progression
+
+Every suit starts at **2**. Enemies drop card pickups, each belonging to a specific suit.
+Collecting one advances **that** suit toward its next rank, up to **Ace**. Higher ranks
+take more cards to reach, so upgrading a suit gets slower the stronger it becomes.
+A higher rank means a stronger shot.
+
+## Mystery cards
+
+Mystery card pickups have special one-time effects, for example:
+
+- **Shuffle**: the current ranks are randomly redistributed between the four suits
+- **Joker**: for a short time, every shot fires all four suits at once
+
+## Controls
+
+- **W / A / S / D**: move
+- **Mouse**: aim
+- **Left click**: shoot
+- **1 / 2 / 3 / 4**: switch suit (♠ / ♥ / ♦ / ♣)
+- **Esc**: pause menu
+
+
+## Project requirements (OOP course)
 ## Cerințe obligatorii 
 
 Nerespectarea duce la nepunctarea proiectului
