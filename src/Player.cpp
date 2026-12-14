@@ -6,8 +6,7 @@
 #include <cmath>
 
 namespace {
-    // Reads W/A/S/D and returns a direction of length 1 (or 0 if no key is held),
-    // so moving diagonally is not faster than moving straight.
+    // Reads W/A/S/D
     sf::Vector2f readMovementInput() {
         sf::Vector2f direction{0.f, 0.f};
         if (sf::Keyboard::isKeyPressed(sf::Keyboard::W)) direction.y -= 1.f;
@@ -43,4 +42,27 @@ void Player::draw(sf::RenderTarget& target) const {
 void Player::keepInsideArena() {
     position.x = std::clamp(position.x, radius, arenaSize.x - radius);
     position.y = std::clamp(position.y, radius, arenaSize.y - radius);
+}
+
+void Player::handleKeyPress(const sf::Keyboard::Key key) {
+    switch (key) {
+        case sf::Keyboard::Num1: arsenal.select(Suit::Spades); break;
+        case sf::Keyboard::Num2: arsenal.select(Suit::Hearts); break;
+        case sf::Keyboard::Num3: arsenal.select(Suit::Diamonds); break;
+        case sf::Keyboard::Num4: arsenal.select(Suit::Clubs); break;
+        case sf::Keyboard::Q:    arsenal.collect(arsenal.getSelected()); break;  // TEMPORARY: until pickups exist
+        default: break;
+    }
+}
+
+void Player::handleMouseScroll(const float delta) {
+    if (delta < 0.f) {
+        arsenal.selectNext();
+    } else if (delta > 0.f) {
+        arsenal.selectPrevious();
+    }
+}
+
+const Arsenal& Player::getArsenal() const { 
+    return arsenal; 
 }

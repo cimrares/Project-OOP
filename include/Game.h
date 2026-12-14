@@ -2,16 +2,12 @@
 #define DEAL_WITH_IT_GAME_H
 
 #include "Player.h"
+#include "Hud.h"
 
 #include <SFML/Graphics/RenderWindow.hpp>
 
-// Owns the window and everything in the game, and runs the main loop.
-class Game {
-public:
-    Game();
-    void run();
 
-private:
+class Game {
     void processEvents();
     void update(float dt);
     void render();
@@ -22,6 +18,10 @@ private:
 
     sf::RenderWindow window;
     Player player;
+    Hud hud;
+public:
+    Game();
+    void run();
 };
 
-#endif // DEAL_WITH_IT_GAME_H
+#endif
